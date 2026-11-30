@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "telegram-qa": {
+      "command": "python3",
+      "args": [
+        "/ABSOLUTE/PATH/TO/telegram-mcp/server.py"
+      ]
+    }
+  }
+}
