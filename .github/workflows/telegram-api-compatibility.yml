@@ -16,7 +16,7 @@ jobs:
   documentation-compatibility:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -29,7 +29,7 @@ jobs:
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Verify Telegram bot identity and webhook registration
         if: ${{ env.TELEGRAM_BOT_TOKEN != '' }}
         run: python scripts/telegram_live_smoke.py
