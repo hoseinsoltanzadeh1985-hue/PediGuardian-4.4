@@ -27,7 +27,7 @@ jobs:
           deno check cloud/supabase/functions/telegram-webhook-v4/telegram_api.ts
 
       - name: Set up Node.js for backgammon rules tests
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
 
